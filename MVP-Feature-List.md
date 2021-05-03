@@ -1,5 +1,7 @@
 # Feature List
 ## Deploying to Heroku
+* The application will be fully functional on the Heroku platform.
+
 ## Signup/Login, Logout, Demo Login
 * Users have the ability to create an account and sign in, and log out of their account.
 * Users can use the demo user credentials to log in to a demo account.
@@ -8,6 +10,7 @@
 ## Restaurants
 * Users can enter a delivery address, which populates the site with nearby available restaurants.
 * Users can click on a restaurant to view the restaurant's available menu and prices.
+* Users can search for a particular restaurant by name.
 * Users can sort restaurants by various criteria, including food category, proximity, and pricing.
 * For a particular restaurant, users can sort food items by alphabetical order, popularity, or pricing.
 
@@ -19,6 +22,13 @@
 * Users cannot add items from two different restaurants into the cart. Each order must be from a single restaurant.
 
 ## Checkout
-* Users can checkout items in their cart.
+* Signed in users can checkout items in their cart. This takes them to the checkout page.
+* From the checkout page, users can decide on a delivery time and confirm their order details and address.
+* Submitting an order clears the cart and creates an order that the user can track.
+
+## Orders
+* Users can view their order progress and edit/cancel their order.
+
 
 ## Bonus Features
+* Live delivery progress.

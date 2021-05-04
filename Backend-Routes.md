@@ -1,11 +1,7 @@
 # Backend Routes (API)
-## Logging In
+## Authentication
 * **/api/auth/login (POST)** - for logging in.
-
-## Signing Up
 * **/api/auth/signup (POST)** - creates a new user.
-
-## Logging out
 * **/api/auth/logout (GET)** - logs out current user.
 
 ## Restaurants

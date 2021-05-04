@@ -5,8 +5,9 @@
 * **/api/auth/logout (GET)** - logs out current user.
 
 ## Restaurants
-* **/api/restaurants (GET)** - shows nearby restaurants.
-* **/api/restaurants/restaurantId (GET)** - gets menu items for a restaurant.
+* **/api/restaurants (GET)** - shows all restaurants in San Francisco.
+* **/api/restaurants/:restaurantId (GET)** - gets menu items for a restaurant.
+* **/api/restaurants/cuisines/:cuisineId (GET)** - gets restaurants for a particular cuisine.
 
 ## Cart
 * **/api/cart (GET)** - gets items in the cart.

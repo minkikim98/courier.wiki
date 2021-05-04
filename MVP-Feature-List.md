@@ -11,7 +11,7 @@
 * Users can enter a delivery address, which populates the site with nearby available restaurants.
 * Users can click on a restaurant to view the restaurant's available menu and prices.
 * Users can search for a particular restaurant by name.
-* Users can sort restaurants by various criteria, including food category, proximity, and pricing.
+* Users can sort restaurants by food category.
 * For a particular restaurant, users can sort food items by alphabetical order, popularity, or pricing.
 
 ## Cart
@@ -33,3 +33,4 @@
 ## Bonus Features
 * Live delivery progress.
 * Reviews
+* Additional restaurant sorting options (proximity, pricing, rating)

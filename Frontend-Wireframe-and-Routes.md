@@ -1,1 +1,1 @@
-![](https://github.com/minkikim98/doordash-clone/blob/master/wiki/images/wireframe.png)
+![](https://github.com/minkikim98/doordash-clone/blob/master/wiki/images/wireframe-and-routes.png)

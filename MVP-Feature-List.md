@@ -26,11 +26,8 @@
 * From the checkout page, users can decide on a delivery time and confirm their order details and address.
 * Submitting an order clears the cart and creates an order that the user can track.
 
-## Orders
-* Users can view their order progress and edit/cancel their order.
-
-
 ## Bonus Features
 * Live delivery progress.
 * Reviews
 * Additional restaurant sorting options (proximity, pricing, rating)
+* Users can view their order progress and edit/cancel their order.
